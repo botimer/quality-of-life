@@ -27,6 +27,7 @@
   programs.neovim = {
     enable = true;
     viAlias = true; # provides a `vi` alias for `nvim`
+    vimAlias = true; # provides a `vim` alias for `nvim`
   };
 
   # Installed declaratively, pinned by flake.lock.

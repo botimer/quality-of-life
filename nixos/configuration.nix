@@ -40,6 +40,7 @@
     pkgs.python315 # latest stable Python (3.15.x)
     pkgs.nodejs_26 # provides `node`, `npm`, `npx`
     pkgs.git
+    pkgs.gh # GitHub CLI
     pkgs.rustc
     pkgs.cargo
     pkgs.zig

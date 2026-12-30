@@ -47,5 +47,6 @@
     pkgs.zig
     pkgs.pulseaudio # parecord/pactl for WSLg PulseAudio microphone capture
     pkgs.whisper-cpp # local speech-to-text (`whisper-cli`)
+    pkgs.rtk # CLI proxy used by pi-rtk-optimizer for command rewriting
   ];
 }

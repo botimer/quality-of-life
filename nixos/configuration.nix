@@ -24,6 +24,9 @@
     "flakes"
   ];
 
+  # Allow unpatched prebuilt Linux binaries (e.g. pip/uv wheels) to run.
+  programs.nix-ld.enable = true;
+
   programs.neovim = {
     enable = true;
     viAlias = true; # provides a `vi` alias for `nvim`
@@ -44,6 +47,11 @@
     pkgs.gh # GitHub CLI
     pkgs.rustc
     pkgs.cargo
+    pkgs.gcc # C compiler and `cc` linker required by Rust native build scripts
+    pkgs.gnumake
+    pkgs.binutils
+    pkgs.pkg-config
+    pkgs.cmake
     pkgs.zig
     pkgs.pulseaudio # parecord/pactl for WSLg PulseAudio microphone capture
     pkgs.whisper-cpp # local speech-to-text (`whisper-cli`)

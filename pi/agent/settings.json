@@ -1,0 +1,70 @@
+{
+  "lastChangelogVersion": "1.12.0",
+  "theme": "dark",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-6-luna",
+  "enabledModels": [
+    "openrouter/deepseek/deepseek-v4.1-flash-1214",
+    "openai-codex/gpt-6-luna",
+    "openai-codex/gpt-6.1-terra",
+    "openai-codex/gpt-6.2-sol",
+    "openai-codex/gpt-6.3-astra"
+  ],
+  "hideThinkingBlock": true,
+  "say": {
+    "enabled": true
+  },
+  "packages": [
+    "npm:pi-web-access",
+    "npm:@wierdbytes/pi-wierdr",
+    "npm:pi-rtk-optimizer",
+    "npm:pi-subagents",
+    "npm:pi-shift-router"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
+    "{\"source\":\"npm:@wierdbytes/pi-wierdr\",\"scope\":\"user\"}": "0.1.1",
+    "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.91.0",
+    "{\"source\":\"npm:pi-shift-router\",\"scope\":\"user\"}": "1.10.0"
+  },
+  "defaultThinkingLevel": "medium",
+  "modelThinkingLevels": {
+    "openai-codex/gpt-6-luna": "high",
+    "openai-codex/gpt-6.1-terra": "medium",
+    "openai-codex/gpt-6.2-sol": "medium",
+    "openai-codex/gpt-6.3-astra": "low"
+  },
+  "subagents": {
+    "agentOverrides": {
+      "scout": {
+        "model": "openai-codex/gpt-6-luna",
+        "thinking": "low"
+      },
+      "researcher": {
+        "model": "openai-codex/gpt-6-luna",
+        "thinking": "medium"
+      },
+      "worker": {
+        "model": "openai-codex/gpt-6-luna",
+        "thinking": "high"
+      },
+      "delegate": {
+        "model": "openai-codex/gpt-6.1-terra",
+        "thinking": "medium"
+      },
+      "reviewer": {
+        "model": "openai-codex/gpt-6.1-terra",
+        "thinking": "high"
+      },
+      "evidence-auditor": {
+        "model": "openai-codex/gpt-6-luna",
+        "thinking": "high"
+      },
+      "oracle": {
+        "model": "openai-codex/gpt-6.2-sol",
+        "thinking": "high"
+      }
+    }
+  }
+}

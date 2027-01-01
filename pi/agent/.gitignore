@@ -1,0 +1,15 @@
+# This directory is also Pi's live agent directory. Ignore runtime state,
+# credentials, installed packages, and new files unless explicitly allowed.
+/*
+!/.gitignore
+!/README.md
+!/settings.json
+!/models.json
+!/extensions/
+/extensions/*
+!/extensions/herdr-agent-state.ts
+!/extensions/voice.ts
+!/extensions/say.ts
+!/extensions/pi-rtk-optimizer/
+/extensions/pi-rtk-optimizer/*
+!/extensions/pi-rtk-optimizer/config.json

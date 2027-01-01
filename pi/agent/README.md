@@ -1,24 +1,20 @@
 # Pi setup
 
-Tracked user config from `~/.pi/agent`:
+`~/.pi/agent` is a symlink to this directory. Pi's configuration, local
+runtime state, and credentials therefore live here together. The `.gitignore`
+uses an allowlist: only explicitly listed configuration and extension files are
+visible to Git; add new files to the allowlist when you intend to track them.
 
-- `settings.json`
-- `models.json`
-- `extensions/`
+Ignored files include `auth.json`, session history, caches, installed packages,
+and local state. They remain physically inside the checkout: do not publish or
+archive the whole directory without excluding them. Git ignores are not a
+security boundary; review changes before committing, including tracked config.
 
-These paths are symlinked from `~/.pi/agent` to this directory, so edits made by
-Pi or its extensions stay in version control.
+On a fresh machine, back up any existing agent directory first, then link it:
 
-Runtime and secret files are intentionally kept out of the repo in
-`~/.pi/agent`:
-
-- `auth.json`
-- `models-store.json`
-- `sessions/`
-- `npm/`
-- `web-search-cache/`
-- `bin/`
-- `pi-web-access/`
+```bash
+ln -s /path/to/quality-of-life/pi/agent ~/.pi/agent
+```
 
 Package sources are listed in `settings.json` under `packages` and installed
 into `~/.pi/agent/npm`. On a fresh machine, reinstall them with `pi install`.

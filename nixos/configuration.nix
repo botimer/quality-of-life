@@ -40,6 +40,7 @@
     pkgs.yq-go # provides the `yq` command
     pkgs.fd
     pkgs.fx
+    pkgs.fzf
     pkgs.ripgrep # provides `rg`
     pkgs.python315 # latest stable Python (3.15.x)
     pkgs.nodejs_26 # provides `node`, `npm`, `npx`
